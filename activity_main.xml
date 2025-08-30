@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#333333"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="355dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="236dp"
+        android:background="#505050"
+        android:gravity="bottom|end"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:textSize="35dp"
+        app:layout_constraintBottom_toTopOf="@+id/tableLayout2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.482"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.666" />
+
+    <TableLayout
+        android:id="@+id/tableLayout2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TableRow
+            android:layout_width="365dp"
+            android:layout_height="137dp">
+
+            <Button
+                android:id="@+id/mult"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#BA630D"
+                android:onClick="calcInp"
+                android:text="×"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/divis"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#BA630D"
+                android:onClick="calcInp"
+                android:text="÷"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/ac"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#BA630D"
+                android:onClick="calcInp"
+                android:text="AC"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/equals"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#BA630D"
+                android:onClick="calcInp"
+                android:text="="
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/sub"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#BA630D"
+                android:onClick="calcInp"
+                android:text="-"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_7"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="7"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_8"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="8"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_9"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="9"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/add"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+
+                android:layout_height="90dp"
+                android:backgroundTint="#BA630D"
+                android:onClick="calcInp"
+                android:text="+"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_4"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="4"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_5"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="5"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_6"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="6"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="154dp">
+
+
+            <Button
+                android:id="@+id/btn_0"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="0"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_1"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="1"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_2"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="2"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btn_3"
+                style='style="?android:attr/buttonBarButtonStyle"'
+                android:layout_width="wrap_content"
+                android:layout_height="90dp"
+                android:backgroundTint="#505050"
+                android:onClick="calcInp"
+                android:text="3"
+                android:textColor="#FDFDFD"
+                android:textSize="20sp" />
+
+        </TableRow>
+    </TableLayout>
+
+    <TableLayout
+        android:layout_width="355dp"
+        android:layout_height="228dp"
+        android:layout_marginTop="4dp"
+        android:gravity="bottom|right|end"
+        app:layout_constraintBottom_toTopOf="@+id/textView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.535"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.68">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
